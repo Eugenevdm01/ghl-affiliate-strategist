@@ -1,14 +1,14 @@
 # Inventory and limitations
 
-Prepared 18 Dec 2026 (SAST). **Private review copy: not pushed, published or shared.**
+Prepared 18 Dec 2026 (SAST). **Published publicly at https://github.com/Eugenevdm01/ghl-affiliate-strategist.**
 
 ## 1. What IS included
 
 | File | Size (bytes) | Purpose |
 |---|---|---|
-| `README.md` | 3,617 | Overview, quick start, folder structure, summary inventory, short limitations |
-| `SETUP.md` | 5,517 | Step-by-step recreation in Grok Bot, ChatGPT Custom GPT and Claude Project; test prompts; attendee pre-launch checklist |
-| `INVENTORY.md` | 5,393 | Included / excluded items and limitations |
+| `README.md` | 3,595 | Overview, quick start, folder structure, summary inventory, short limitations |
+| `SETUP.md` | 5,643 | Step-by-step recreation in Grok Bot, ChatGPT Custom GPT and Claude Project; test prompts; attendee pre-launch checklist |
+| `INVENTORY.md` | 5,418 | Included / excluded items and limitations |
 | `profile/system-prompt.md` | 6,174 | Portable bot instructions: role, goal, skill run order, all compliance hard rules, `[YOUR_*]` placeholder table |
 | `skills/ghl-affiliate-program.md` | 15,523 | Program facts (40% commission, 45-day Qualified Purchase, 90-day last click, Tipalti payouts, conditional 5% second tier, 30-day trial eligibility), link types, link-checking routine, Program Policies rules, four tracking stages, weekly reconciliation sheet and scorecard |
 | `skills/ghl-affiliate-growth-plan.md` | 11,486 | Lead-gen systems, audience funnel ideas, lead magnets, non-brand Google Ads guidance, social image/copy templates, consent-based follow-up (POPIA, CAN-SPAM, TCPA, WhatsApp), sourced case-study lessons, monthly plan, disclosure template |

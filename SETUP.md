@@ -1,7 +1,7 @@
 # Setup: recreate the GHL Affiliate Strategist
 
 ## 0. Before you start
-- Unzip the archive.
+- Clone or download this public repository (https://github.com/Eugenevdm01/ghl-affiliate-strategist), or unzip the archive if you received a copy.
 - Open `profile/system-prompt.md` and the five files in `skills/`, and replace the placeholders listed at the bottom of `system-prompt.md`:
   `[YOUR_NAME]`, `[YOUR_CITY]`, `[YOUR_TIMEZONE]`, `[YOUR_SPONSORSHIP_STATUS]`, `[YOUR_FUNNEL_BUILDER]`, `[YOUR_COMMUNITY_OR_BRAND]`, `[YOUR_TRIAL_GOAL]`, `[YOUR_TRIAL_LINK]`, `[YOUR_RECRUITMENT_LINK]`, `[YOUR_BRAND_COLOURS]`, `[YOUR_LOCAL_CONTEXT]`.
 - Keep the skill placeholders `[AFFILIATE LINK]` and `[PRIVACY POLICY URL]` in the 15-sentence prompt until you have verified your own values.

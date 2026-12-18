@@ -1,6 +1,6 @@
-# GHL Affiliate Strategist: portable template (private review copy)
+# GHL Affiliate Strategist: portable template
 
-**Status: PRIVATE, for the owner's review only. Not published, not pushed to GitHub, not shared.**
+**Status: Public template repository at https://github.com/Eugenevdm01/ghl-affiliate-strategist.**
 
 A portable, sanitized copy of the **GHL Affiliate Strategist** bot: an AI assistant that helps a HighLevel (GoHighLevel) affiliate plan lead generation, funnels, lead magnets, hooks, slogans, live demos and follow-up, while keeping HighLevel's affiliate rules (disclosure, no income claims, link types, consent) in view.
 
